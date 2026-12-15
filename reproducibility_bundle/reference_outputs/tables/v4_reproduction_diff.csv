@@ -1,0 +1,114 @@
+﻿comparison,metric,v4,v5,difference,comment
+GSE25066,n,482.0,482.0,0.0,Agrees at displayed precision
+GSE25066,pCR,98.0,98.0,0.0,Agrees at displayed precision
+GSE32646,n,115.0,115.0,0.0,Agrees at displayed precision
+GSE32646,pCR,27.0,27.0,0.0,Agrees at displayed precision
+GSE41998,n,253.0,253.0,0.0,Agrees at displayed precision
+GSE41998,pCR,69.0,69.0,0.0,Agrees at displayed precision
+GSE163882,n,220.0,220.0,0.0,Agrees at displayed precision
+GSE163882,pCR,80.0,80.0,0.0,Agrees at displayed precision
+GSE123845,n,110.0,110.0,0.0,Agrees at displayed precision
+GSE123845,pCR,42.0,42.0,0.0,Agrees at displayed precision
+GSE164458,n,482.0,482.0,0.0,Agrees at displayed precision
+GSE164458,pCR,236.0,236.0,0.0,Agrees at displayed precision
+GSE194040,n,177.0,177.0,0.0,Agrees at displayed precision
+GSE194040,pCR,29.0,29.0,0.0,Agrees at displayed precision
+ISPY HR+/HER2-,n,94.0,94.0,0.0,Agrees at displayed precision
+ISPY HR+/HER2-,pCR,14.0,14.0,0.0,Agrees at displayed precision
+ISPY TNBC,n,83.0,83.0,0.0,Agrees at displayed precision
+ISPY TNBC,pCR,15.0,15.0,0.0,Agrees at displayed precision
+Historical,known,1312.0,1312.0,0.0,Agrees at displayed precision
+Historical,keep,1045.0,1045.0,0.0,Agrees at displayed precision
+Common C,M16 OR,,1.3088813477275256,,Not reported numerically in v4
+REML C,M16 OR,,1.3360572855099788,,Not reported numerically in v4
+Common C,M19 OR,1.35,1.3483763734430374,-0.0016236265569626873,Agrees at displayed precision
+REML C,M19 OR,,1.3946645813198586,,Not reported numerically in v4
+Common C,NNLS OR,1.33,1.3254361550988225,-0.004563844901177561,Agrees at displayed precision
+REML C,NNLS OR,,1.325436155098903,,Not reported numerically in v4
+Common CI,M16 OR,,0.9658079444275262,,Not reported numerically in v4
+REML CI,M16 OR,,0.9658079444275612,,Not reported numerically in v4
+Common CI,M19 OR,0.98,0.9808402228877546,0.0008402228877546492,Agrees at displayed precision
+REML CI,M19 OR,,0.9808402228877944,,Not reported numerically in v4
+Common CI,NNLS OR,,1.1310720368270952,,Not reported numerically in v4
+REML CI,NNLS OR,,1.1310720368269724,,Not reported numerically in v4
+Common CIP,M16 OR,,0.8975904406469591,,Not reported numerically in v4
+REML CIP,M16 OR,,0.8975904406469959,,Not reported numerically in v4
+Common CIP,M19 OR,0.9,0.8979749160961144,-0.0020250839038856716,Agrees at displayed precision
+REML CIP,M19 OR,,0.8979749160961505,,Not reported numerically in v4
+Common CIP,NNLS OR,0.99,0.9938096296620392,0.003809629662039238,Agrees at displayed precision
+REML CIP,NNLS OR,,0.9938096296620098,,Not reported numerically in v4
+Common CP,M16 OR,,1.2970604641714452,,Not reported numerically in v4
+REML CP,M16 OR,,1.3329160664179909,,Not reported numerically in v4
+Common CP,M19 OR,1.34,1.3421367754587037,0.0021367754587036103,Agrees at displayed precision
+REML CP,M19 OR,,1.38994365028195,,Not reported numerically in v4
+Common CP,NNLS OR,,1.231049381091481,,Not reported numerically in v4
+REML CP,NNLS OR,,1.231224850711612,,Not reported numerically in v4
+Common ERHER,M19 OR,,1.356487239217553,,Not reported numerically in v4
+REML ERHER,M19 OR,,1.3981370031631934,,Not reported numerically in v4
+Common ERHER,NNLS OR,1.34,1.3425929760158677,0.0025929760158676096,Agrees at displayed precision
+REML ERHER,NNLS OR,1.34,1.3425929760159474,0.0025929760159473236,Agrees at displayed precision
+Common interaction,M19 OR,,1.7427017567905794,,Not reported numerically in v4
+REML interaction,M19 OR,,1.7427017567907117,,Not reported numerically in v4
+Common interaction,NNLS OR,,1.6865620555438865,,Not reported numerically in v4
+REML interaction,NNLS OR,1.68,1.686562055543949,0.0065620555439489525,"Original code, split indices and unrounded parameters unavailable."
+GSE163882 C,base_auc,0.704,0.7038839285714286,-0.00011607142857139596,Agrees at displayed precision
+GSE163882 C,plus_auc,0.738,0.7384821428571429,0.0004821428571428754,Agrees at displayed precision
+GSE163882 C,delta_auc,0.035,0.0345982142857143,-0.00040178571428570176,Agrees at displayed precision
+GSE163882 C,base_brier,,0.2234444666527744,,Not reported numerically in v4
+GSE163882 C,plus_brier,,0.2169357805491963,,Not reported numerically in v4
+GSE163882 C,delta_brier,,-0.006508686103578,,Not reported numerically in v4
+GSE163882 C,base_citl,,0.6822482117583529,,Not reported numerically in v4
+GSE163882 C,plus_citl,,0.6561760803396302,,Not reported numerically in v4
+GSE163882 C,base_slope,,0.9705144045679008,,Not reported numerically in v4
+GSE163882 C,plus_slope,,1.0851161638274602,,Not reported numerically in v4
+GSE163882 CP,base_auc,,0.7385714285714285,,Not reported numerically in v4
+GSE163882 CP,plus_auc,,0.7473214285714286,,Not reported numerically in v4
+GSE163882 CP,delta_auc,,0.00875,,Not reported numerically in v4
+GSE163882 CP,base_brier,,0.2140346316434106,,Not reported numerically in v4
+GSE163882 CP,plus_brier,,0.2085698534745468,,Not reported numerically in v4
+GSE163882 CP,delta_brier,,-0.0054647781688638,,Not reported numerically in v4
+GSE163882 CP,base_citl,,0.7006219075240154,,Not reported numerically in v4
+GSE163882 CP,plus_citl,,0.6711415642491653,,Not reported numerically in v4
+GSE163882 CP,base_slope,,0.9822480580767972,,Not reported numerically in v4
+GSE163882 CP,plus_slope,,0.9859915396193648,,Not reported numerically in v4
+GSE163882 CI,base_auc,0.741,0.7413392857142858,0.00033928571428576415,Agrees at displayed precision
+GSE163882 CI,plus_auc,0.74,0.7404464285714286,0.00044642857142862535,Agrees at displayed precision
+GSE163882 CI,delta_auc,-0.001,-0.0008928571428571,0.00010714285714290002,Agrees at displayed precision
+GSE163882 CI,base_brier,,0.2215948434642057,,Not reported numerically in v4
+GSE163882 CI,plus_brier,,0.2220821443925501,,Not reported numerically in v4
+GSE163882 CI,delta_brier,,0.0004873009283443,,Not reported numerically in v4
+GSE163882 CI,base_citl,,0.7533036616925534,,Not reported numerically in v4
+GSE163882 CI,plus_citl,,0.7600055454104351,,Not reported numerically in v4
+GSE163882 CI,base_slope,,1.130790160083738,,Not reported numerically in v4
+GSE163882 CI,plus_slope,,1.1308625167650197,,Not reported numerically in v4
+GSE163882 CIP,base_auc,0.751,0.7511607142857143,0.0001607142857142918,Agrees at displayed precision
+GSE163882 CIP,plus_auc,0.753,0.7519642857142858,-0.001035714285714251,Exact cause unresolved. Original panel mapping and rank tie implementation unavailable.
+GSE163882 CIP,delta_auc,0.002,0.0008035714285714,-0.0011964285714286,Exact cause unresolved. Original panel mapping and rank tie implementation unavailable.
+GSE163882 CIP,base_brier,0.213,0.2130974950779361,9.749507793610501e-05,Agrees at displayed precision
+GSE163882 CIP,plus_brier,0.217,0.2172003079522964,0.0002003079522963913,Agrees at displayed precision
+GSE163882 CIP,delta_brier,,0.0041028128743602,,Not reported numerically in v4
+GSE163882 CIP,base_citl,0.77,0.7786207615905975,0.008620761590597437,Exact cause unresolved. Original panel mapping and rank tie implementation unavailable.
+GSE163882 CIP,plus_citl,0.83,0.8375712474878892,0.007571247487889288,Exact cause unresolved. Original panel mapping and rank tie implementation unavailable.
+GSE163882 CIP,base_slope,,1.0177113204379056,,Not reported numerically in v4
+GSE163882 CIP,plus_slope,,1.0382562160245206,,Not reported numerically in v4
+GSE123845 TIL,base_auc,0.649,0.6433648459383753,-0.005635154061624736,Exact cause unresolved. Original folds and bootstrap seeds unavailable. Repeated grouped stratified splits regenerated.
+GSE123845 TIL,plus_auc,0.672,0.6718837535014005,-0.00011624649859953706,Agrees at displayed precision
+GSE123845 TIL,delta_auc,0.023,0.0285189075630252,0.005518907563025199,Exact cause unresolved. Original folds and bootstrap seeds unavailable. Repeated grouped stratified splits regenerated.
+GSE123845 TIL,base_brier,,0.2294880850384006,,Not reported numerically in v4
+GSE123845 TIL,plus_brier,,0.2199535838918447,,Not reported numerically in v4
+GSE123845 TIL,delta_brier,-0.008,-0.0095345011465558,-0.0015345011465557994,Exact cause unresolved. Original folds and bootstrap seeds unavailable. Repeated grouped stratified splits regenerated.
+GSE123845 TIL,OR,1.84,1.8351267227157124,-0.004873277284287658,Agrees at displayed precision
+GSE123845 TIL+Imm,base_auc,0.665,0.6531687675070028,-0.011831232492997223,Exact cause unresolved. Original folds and bootstrap seeds unavailable. Repeated grouped stratified splits regenerated.
+GSE123845 TIL+Imm,plus_auc,0.662,0.6519782913165266,-0.010021708683473407,Exact cause unresolved. Original folds and bootstrap seeds unavailable. Repeated grouped stratified splits regenerated.
+GSE123845 TIL+Imm,delta_auc,-0.004,-0.0011904761904761,0.0028095238095239,Exact cause unresolved. Original folds and bootstrap seeds unavailable. Repeated grouped stratified splits regenerated.
+GSE123845 TIL+Imm,base_brier,,0.2262027214508922,,Not reported numerically in v4
+GSE123845 TIL+Imm,plus_brier,,0.226885471822746,,Not reported numerically in v4
+GSE123845 TIL+Imm,delta_brier,,0.0006827503718537,,Not reported numerically in v4
+GSE123845 TIL+Imm,OR,,2.437355813384928,,Not reported numerically in v4
+GSE123845 IHC,base_auc,,0.6270068027210883,,Not reported numerically in v4
+GSE123845 IHC,plus_auc,,0.6559353741496599,,Not reported numerically in v4
+GSE123845 IHC,delta_auc,0.031,0.0289285714285715,-0.0020714285714284984,Exact cause unresolved. Original folds and bootstrap seeds unavailable. Repeated grouped stratified splits regenerated.
+GSE123845 IHC,base_brier,,0.2311201453605785,,Not reported numerically in v4
+GSE123845 IHC,plus_brier,,0.2251545698380421,,Not reported numerically in v4
+GSE123845 IHC,delta_brier,,-0.0059655755225363,,Not reported numerically in v4
+GSE123845 IHC,OR,,1.7911615241010188,,Not reported numerically in v4
